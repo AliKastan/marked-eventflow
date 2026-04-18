@@ -1,0 +1,26 @@
+[
+  {
+    "name": "StackOverflow",
+    "otd": 0.08290196819608861,
+    "rmse": 0.07324887853143353,
+    "mark_accuracy": 0.33576923076923076,
+    "joint_otd": 0.4720411329957909,
+    "checkpoint": "checkpoints/md_stackoverflow\\best_time_model.pt"
+  },
+  {
+    "name": "MIMIC-II",
+    "otd": 0.6923067054544121,
+    "rmse": 0.18431893023021467,
+    "mark_accuracy": 0.375,
+    "joint_otd": 1.3230759362236428,
+    "checkpoint": "checkpoints/md_mimic\\best_time_model.pt"
+  },
+  {
+    "name": "Retweet",
+    "otd": 0.18796555264889905,
+    "rmse": 0.1221655072698453,
+    "mark_accuracy": 0.5541,
+    "joint_otd": 0.3898948242250815,
+    "checkpoint": "checkpoints/md_retweet\\best_time_model.pt"
+  }
+]

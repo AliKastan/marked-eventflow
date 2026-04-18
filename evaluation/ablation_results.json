@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "no_mark",
+    "pretty": "No Mark (time only)",
+    "reports_marks": false,
+    "otd": 0.09231039058374531,
+    "rmse": 0.08382527125567608,
+    "mark_accuracy": null,
+    "joint_otd": null,
+    "checkpoint": "checkpoints/no_mark\\best_time_model.pt"
+  },
+  {
+    "variant": "independent",
+    "pretty": "Independent heads",
+    "reports_marks": true,
+    "otd": 0.09603824195330221,
+    "rmse": 0.08643977546354892,
+    "mark_accuracy": 0.3956923076923077,
+    "joint_otd": 0.6808749623625583,
+    "checkpoint": "checkpoints/independent\\best_time_model.pt"
+  },
+  {
+    "variant": "no_hawkes",
+    "pretty": "No Hawkes (joint flow)",
+    "reports_marks": true,
+    "otd": 0.06186918672953401,
+    "rmse": 0.05426835815864399,
+    "mark_accuracy": 0.3262307692307692,
+    "joint_otd": 0.4242762988364439,
+    "checkpoint": "checkpoints/no_hawkes\\best_joint_model.pt"
+  },
+  {
+    "variant": "full",
+    "pretty": "Full Model (ours)",
+    "reports_marks": true,
+    "otd": 0.06854603580106289,
+    "rmse": 0.05617409698657041,
+    "mark_accuracy": 0.3314615384615385,
+    "joint_otd": 0.4389239978313319,
+    "checkpoint": "checkpoints/full\\best_joint_model.pt"
+  }
+]

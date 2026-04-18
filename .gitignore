@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Checkpoints (too large for git)
+checkpoints/
+*.pt
+*.ckpt
+
+# Cached datasets (regenerate via data/download.py)
+data/*.pkl
+data/*.json
+data/*.tar.gz
+data/*.pt
+data/stackoverflow/
+data/retweet_*.json
+data/mimic_*.txt
+
+# Per-run artifacts
+wandb/
+tea_debug.log
+*.log
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+data_path: data/stackoverflow_real.pkl
+num_marks: 22
+n_events: 10
+d_model: 256
+batch_size: 32
+lr: 3.0e-4
+max_epochs: 50
+lambda_mark: 0.1
+warmup_epochs: 10
+patience: 10
+wandb_mode: offline
+ckpt_dir: checkpoints/independent
+model_type: independent

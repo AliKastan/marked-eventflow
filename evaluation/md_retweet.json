@@ -1,0 +1,13 @@
+{
+  "otd": 0.18796555264889905,
+  "rmse": 0.1221655072698453,
+  "mark_accuracy": 0.5541,
+  "per_class_accuracy": {
+    "1": 0.49694077337249143,
+    "0": 0.6392961876832844,
+    "2": 0.04912663755458515
+  },
+  "joint_otd": 0.3898948242250815,
+  "n_sequences": 2000,
+  "checkpoint": "checkpoints/md_retweet\\best_time_model.pt"
+}
